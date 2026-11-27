@@ -307,29 +307,40 @@ body {
 .tablas-lado-a-lado {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
-    gap: 20px;
+    align-items: stretch;
+    gap: 18px;
     width: 100%;
-    max-width: 760px;
+    max-width: 820px;
     margin: 0 auto;
 }
 
-.bloque-stat {
-    flex: 1;
+/* Izquierda más angosta y derecha más ancha, como en la imagen */
+.tablas-lado-a-lado .bloque-stat:first-child {
+    flex: 0.85;
     min-width: 0;
+}
+
+.tablas-lado-a-lado .bloque-stat:last-child {
+    flex: 1.15;
+    min-width: 0;
+}
+
+.bloque-stat {
     background: #ffffff;
     color: #0f172a;
-    border-radius: 10px;
-    padding: 12px 14px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    border-radius: 16px;
+    padding: 14px 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
     text-align: center;
+    overflow: hidden;
 }
 
 .bloque-stat h3 {
-    margin: 0 0 8px;
-    font-size: 0.92rem;
+    margin: 0 0 10px;
+    font-size: 0.95rem;
+    font-weight: 800;
     border-bottom: 2px solid #eab308;
-    padding-bottom: 5px;
+    padding-bottom: 6px;
     text-align: center;
 }
 
@@ -337,13 +348,13 @@ body {
     width: 100%;
     margin: 0 auto;
     border-collapse: collapse;
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     text-align: center;
 }
 
 .tabla-stats th,
 .tabla-stats td {
-    padding: 5px 6px;
+    padding: 6px 8px;
     border-bottom: 1px solid #e2e8f0;
     text-align: center;
 }
@@ -353,22 +364,18 @@ body {
     font-weight: 700;
 }
 
-/* ---------------- RESPONSIVE ---------------- */
+/* En celular se acomodan una debajo de la otra */
 @media (max-width: 768px) {
-    .table {
-        display: block;
-        overflow-x: auto;
-        max-width: 100%;
-        font-size: 0.75rem;
-    }
-
     .tablas-lado-a-lado {
         flex-direction: column;
         align-items: center;
+        gap: 16px;
         max-width: 100%;
     }
 
-    .bloque-stat {
+    .tablas-lado-a-lado .bloque-stat:first-child,
+    .tablas-lado-a-lado .bloque-stat:last-child {
+        flex: none;
         width: 100%;
         max-width: 460px;
     }
