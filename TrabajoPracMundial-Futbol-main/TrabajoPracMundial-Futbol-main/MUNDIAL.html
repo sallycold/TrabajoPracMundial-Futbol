@@ -33,68 +33,108 @@
 
 </nav>
 
-<!-- HECHOS HISTORICOS -->
-<div class="contenedor">
+<!-- SECCIÓN HECHOS HISTÓRICOS (CARRUSEL CON TEXTO EN IMÁGENES) -->
+<section class="seccion-historica">
+    <div class="container">
+        <h2 class="titulo-seccion text-center mb-4">Hechos Históricos</h2>
 
-    <!-- TEXTO -->
-    <div>
-        <h2>Hechos Históricos</h2>
-        <br>
+        <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
 
-        <ul>
-            <li>El Maracanazo (1950)</li>
-            <li>El Milagro de Berna (1954)</li>
-            <li>El Gol Fantasma (1966)</li>
-            <li>Polémicas de Dictaduras</li>
-            <li>La Mano de Dios (1986)</li>
-            <li>El cabezazo de Zidane (2006)</li>
-        </ul>
-    </div>
+                <!-- GRUPO 1 (Ordenado cronológicamente) -->
+                <div class="carousel-item active">
+                    <div class="row g-3">
+                        <!-- Tarjeta 1 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="Maracanazo.jpg" alt="El Maracanazo">
+                                <div class="info-overlay">
+                                    <span class="anio">1950</span>
+                                    <h4>El Maracanazo</h4>
+                                    <p>Uruguay vence a Brasil 2-1 en un Maracaná repleto.</p>
+                                </div>
+                            </div>
+                        </div>
 
-    <!-- CARRUSEL -->
-    
-    <div class="carrusel-contenedor">
+                        <!-- Tarjeta 2 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="El Milagro de Berna.jpg" alt="El Milagro de Berna">
+                                <div class="info-overlay">
+                                    <span class="anio">1954</span>
+                                    <h4>El Milagro de Berna</h4>
+                                    <p>Alemania Federal remonta ante la favorita Hungría.</p>
+                                </div>
+                            </div>
+                        </div>
 
-    <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
-
-        <div class="carousel-inner">
-
-            <!-- GRUPO 1 -->
-            <div class="carousel-item active">
-                <div class="d-flex">
-                    <img src="Maracanazo.jpg" class="img-carrusel">
-                    <img src="El Milagro de Berna.jpg" class="img-carrusel">
-                    <img src="maradona.png" class="img-carrusel">
+                        <!-- Tarjeta 3 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="golFantas.jpg" alt="El Gol Fantasma">
+                                <div class="info-overlay">
+                                    <span class="anio">1966</span>
+                                    <h4>El Gol Fantasma</h4>
+                                    <p>El polémico disparo de Hurst en la final de Wembley.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- GRUPO 2 -->
+                <div class="carousel-item">
+                    <div class="row g-3">
+                        <!-- Tarjeta 4 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="distadura1.jpg" alt="Polémicas de Dictaduras">
+                                <div class="info-overlay">
+                                    <span class="anio">1934 / 1978</span>
+                                    <h4>Polémicas y Política</h4>
+                                    <p>Mundiales marcados por regímenes autoritarios.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta 5 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="maradona.png" alt="La Mano de Dios">
+                                <div class="info-overlay">
+                                    <span class="anio">1986</span>
+                                    <h4>La Mano de Dios</h4>
+                                    <p>El histórico gol de Maradona frente a Inglaterra.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta 6 -->
+                        <div class="col-md-4">
+                            <div class="tarjeta-historia">
+                                <img src="pelado.jpg" alt="El cabezazo de Zidane">
+                                <div class="info-overlay">
+                                    <span class="anio">2006</span>
+                                    <h4>El Cabezazo de Zidane</h4>
+                                    <p>La expulsión del astro francés en la final de Berlín.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
-            <!-- GRUPO 2 -->
-            <div class="carousel-item">
-                <div class="d-flex">
-                    <img src="pelado.jpg" class="img-carrusel">
-                    <img src="golFantas.jpg" class="img-carrusel">
-                    <img src="distadura1.jpg" class="img-carrusel">
-                </div>
-            </div>
-
+            <!-- BOTONES DE CONTROL -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
         </div>
-
-        <!-- BOTONES -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-
-        <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
-
     </div>
-
-</div>
-
-</div>
-
-</div>
+</section>
 
 <!-- Bootstrap JS -->
 
