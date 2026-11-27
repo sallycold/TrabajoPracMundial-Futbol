@@ -172,54 +172,7 @@ body {
     }
 }
 
-
-/* ---------------- TABLA PRINCIPAL (SEDES DEL MUNDIAL) ---------------- */
-.table {
-    width: 100%;
-    max-width: 760px;
-    margin: 0 auto;
-    border-collapse: collapse;
-    background: #ffffff;
-    color: #0f172a;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-    font-size: 0.8rem;
-    text-align: center;
-}
-
-.table th h1 {
-    font-size: 1.2rem;
-    margin: 4px 0;
-    font-weight: 800;
-}
-
-.table th {
-    background: #0f172a;
-    color: #facc15;
-    padding: 6px 8px;
-    text-align: center;
-    vertical-align: middle;
-}
-
-.table td {
-    padding: 5px 8px;
-    border: 1px solid #cbd5e1;
-    text-align: center;
-    vertical-align: middle;
-}
-
-.table img {
-    width: 20px;
-    height: auto;
-    vertical-align: middle;
-}
-
-.table tr:hover {
-    background: #f1f5f9;
-}
-
-/* ---------------- ASIDE Y TABLAS DE ESTADÍSTICAS ---------------- */
+/* ---------------- CONTENEDOR DE TABLAS ---------------- */
 .contenedor {
     display: flex;
     flex-direction: column;
@@ -232,16 +185,16 @@ body {
     text-align: center;
 }
 
-.fila-principal {
+.contenedor > div {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* ---------------- TABLA PRINCIPAL ---------------- */
+/* ---------------- TABLA PRINCIPAL (SEDES DEL MUNDIAL) ---------------- */
 .table {
     width: 100%;
-    max-width: 760px;
+    max-width: 720px;
     margin: 0 auto;
     border-collapse: collapse;
     background: #ffffff;
@@ -249,14 +202,19 @@ body {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     text-align: center;
 }
 
 .table th h1 {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     margin: 4px 0;
     font-weight: 800;
+}
+
+.table th,
+.table td:first-child {
+    font-weight: 600;
 }
 
 .table th {
@@ -268,7 +226,7 @@ body {
 }
 
 .table td {
-    padding: 5px 8px;
+    padding: 5px 7px;
     border: 1px solid #cbd5e1;
     text-align: center;
     vertical-align: middle;
@@ -291,11 +249,10 @@ body {
     align-items: stretch;
     gap: 18px;
     width: 100%;
-    max-width: 820px;
+    max-width: 760px;
     margin: 0 auto;
 }
 
-/* Izquierda más angosta y derecha más ancha, como en la imagen */
 .tablas-lado-a-lado .bloque-stat:first-child {
     flex: 0.85;
     min-width: 0;
@@ -318,7 +275,7 @@ body {
 
 .bloque-stat h3 {
     margin: 0 0 10px;
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     font-weight: 800;
     border-bottom: 2px solid #eab308;
     padding-bottom: 6px;
@@ -329,13 +286,13 @@ body {
     width: 100%;
     margin: 0 auto;
     border-collapse: collapse;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     text-align: center;
 }
 
 .tabla-stats th,
 .tabla-stats td {
-    padding: 6px 8px;
+    padding: 5px 7px;
     border-bottom: 1px solid #e2e8f0;
     text-align: center;
 }
@@ -345,22 +302,6 @@ body {
     font-weight: 700;
 }
 
-/* En celular se acomodan una debajo de la otra */
-@media (max-width: 768px) {
-    .tablas-lado-a-lado {
-        flex-direction: column;
-        align-items: center;
-        gap: 16px;
-        max-width: 100%;
-    }
-
-    .tablas-lado-a-lado .bloque-stat:first-child,
-    .tablas-lado-a-lado .bloque-stat:last-child {
-        flex: none;
-        width: 100%;
-        max-width: 460px;
-    }
-}
 /* ---------------- PREMIOS ---------------- */
 .premios-mundial {
     max-width: 1100px;
@@ -371,7 +312,7 @@ body {
 }
 
 .subtitulo-premios {
-    color: #94a3b8;
+    color: #cbd5e1;
     margin: 0 auto 24px auto;
     max-width: 650px;
 }
@@ -428,7 +369,11 @@ body {
     font-size: 0.95rem;
 }
 
-/* Detalles de color por premio */
+.premio-ganador {
+    margin-bottom: 8px !important;
+    color: #0f172a !important;
+}
+
 .premio-balon { border-top: 4px solid #eab308; }
 .premio-balon .premio-badge { background: #fef9c3; color: #854d0e; }
 
@@ -441,8 +386,7 @@ body {
 .premio-joven { border-top: 4px solid #3b82f6; }
 .premio-joven .premio-badge { background: #dbeafe; color: #1e40af; }
 
-/* ---------------- CONTENEDORES E IMÁGENES ---------------- */
-.contenedor,
+/* ---------------- CONTENEDORES AUXILIARES Y FOOTER ---------------- */
 .contenedor-articulo {
     display: flex;
     justify-content: center;
@@ -482,7 +426,6 @@ body {
     border-radius: 10px;
 }
 
-/* ---------------- FOOTER ---------------- */
 .abajo {
     background: #111827;
     margin-top: 50px;
@@ -530,36 +473,24 @@ body {
         max-width: 240px;
     }
 
-    .panel-estadisticas,
-    .table {
-        width: 95%;
-    }
-
-    .contenedor,
-    .contenedor-articulo {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
-    aside {
-        width: 100%;
-    }
-
-    .historico {
-        width: 90%;
-        height: auto;
-        margin: 0 auto;
-    }
-
-    .imagenes_categ {
-        width: 170px;
-        margin: 0 auto;
-    }
-
     .table {
         display: block;
         overflow-x: auto;
-        font-size: 13px;
+        max-width: 100%;
+        font-size: 0.74rem;
+    }
+
+    .tablas-lado-a-lado {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        max-width: 100%;
+    }
+
+    .tablas-lado-a-lado .bloque-stat:first-child,
+    .tablas-lado-a-lado .bloque-stat:last-child {
+        flex: none;
+        width: 100%;
+        max-width: 460px;
     }
 }
