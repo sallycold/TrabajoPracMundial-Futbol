@@ -1,142 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-
-   <link rel="stylesheet" href="estilos.css">
+  <title>Historial - FIFA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
+  <!-- CABECERA CON IMAGEN GRANDE Y MENÚ -->
+  <header class="hero-fifa">
+    <div class="hero-overlay">
+      <div class="container text-center">
+        <h1 class="titulo-principal">HISTORIAL - FIFA</h1>
+        <p class="subtitulo">Los momentos más inolvidables de la historia de los mundiales</p>
 
+        <nav class="menu-principal">
+          <input type="checkbox" id="menu-toggle">
+          <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú">☰</label>
 
-<div class="contenido">
-    HISTORIAL - FIFA
-</div>
-
-
-
-<nav>
-
-<input type="checkbox" id="menu-toggle">
-
-<label for="menu-toggle">☰</label>
-
-<div class="menu">
-    <a href="#titulos">Títulos</a>
-    <a href="#asistencia">Asistencia</a>
-    <a href="#premios">Premios</a>
-    <a href="#contactos">Contactos</a>
-</div>
-
-</nav>
-
-<!-- SECCIÓN HECHOS HISTÓRICOS (CARRUSEL CON TEXTO EN IMÁGENES) -->
-<section class="seccion-historica">
-    <div class="container">
-        <h2 class="titulo-seccion text-center mb-4">Hechos Históricos</h2>
-
-        <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-
-                <!-- GRUPO 1 (Ordenado cronológicamente) -->
-                <div class="carousel-item active">
-                    <div class="row g-3">
-                        <!-- Tarjeta 1 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="Maracanazo.jpg" alt="El Maracanazo">
-                                <div class="info-overlay">
-                                    <span class="anio">1950</span>
-                                    <h4>El Maracanazo</h4>
-                                    <p>Uruguay vence a Brasil 2-1 en un Maracaná repleto.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tarjeta 2 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="El Milagro de Berna.jpg" alt="El Milagro de Berna">
-                                <div class="info-overlay">
-                                    <span class="anio">1954</span>
-                                    <h4>El Milagro de Berna</h4>
-                                    <p>Alemania Federal remonta ante la favorita Hungría.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tarjeta 3 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="golFantas.jpg" alt="El Gol Fantasma">
-                                <div class="info-overlay">
-                                    <span class="anio">1966</span>
-                                    <h4>El Gol Fantasma</h4>
-                                    <p>El polémico disparo de Hurst en la final de Wembley.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- GRUPO 2 -->
-                <div class="carousel-item">
-                    <div class="row g-3">
-                        <!-- Tarjeta 4 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="distadura1.jpg" alt="Polémicas de Dictaduras">
-                                <div class="info-overlay">
-                                    <span class="anio">1934 / 1978</span>
-                                    <h4>Polémicas y Política</h4>
-                                    <p>Mundiales marcados por regímenes autoritarios.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tarjeta 5 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="maradona.png" alt="La Mano de Dios">
-                                <div class="info-overlay">
-                                    <span class="anio">1986</span>
-                                    <h4>La Mano de Dios</h4>
-                                    <p>El histórico gol de Maradona frente a Inglaterra.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tarjeta 6 -->
-                        <div class="col-md-4">
-                            <div class="tarjeta-historia">
-                                <img src="pelado.jpg" alt="El cabezazo de Zidane">
-                                <div class="info-overlay">
-                                    <span class="anio">2006</span>
-                                    <h4>El Cabezazo de Zidane</h4>
-                                    <p>La expulsión del astro francés en la final de Berlín.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- BOTONES DE CONTROL -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
-            </button>
-        </div>
+          <div class="menu">
+            <a href="#titulos">Títulos</a>
+            <a href="#asistencia">Asistencia</a>
+            <a href="#premios">Premios</a>
+            <a href="#contactos">Contactos</a>
+          </div>
+        </nav>
+      </div>
     </div>
-</section>
+  </header>
 
-<!-- Bootstrap JS -->
+  <!-- SECCIÓN HECHOS HISTÓRICOS (CARRUSEL CON TEXTO EN IMÁGENES) -->
+  <section class="seccion-historica">
+    <div class="container">
+      <h2 class="titulo-seccion text-center mb-4">Hechos Históricos</h2>
+
+      <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- GRUPO 1 (Ordenado cronológicamente) -->
+          <div class="carousel-item active">
+            <div class="row g-3">
+              <!-- Tarjeta 1 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="Maracanazo.jpg" alt="El Maracanazo">
+                  <div class="info-overlay">
+                    <span class="anio">1950</span>
+                    <h4>El Maracanazo</h4>
+                    <p>Uruguay vence a Brasil 2-1 en un Maracaná repleto.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 2 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="El Milagro de Berna.jpg" alt="El Milagro de Berna">
+                  <div class="info-overlay">
+                    <span class="anio">1954</span>
+                    <h4>El Milagro de Berna</h4>
+                    <p>Alemania Federal remonta ante la favorita Hungría.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 3 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="golFantas.jpg" alt="El Gol Fantasma">
+                  <div class="info-overlay">
+                    <span class="anio">1966</span>
+                    <h4>El Gol Fantasma</h4>
+                    <p>El polémico disparo de Hurst en la final de Wembley.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GRUPO 2 -->
+          <div class="carousel-item">
+            <div class="row g-3">
+              <!-- Tarjeta 4 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="distadura1.jpg" alt="Polémicas de Dictaduras">
+                  <div class="info-overlay">
+                    <span class="anio">1934 / 1978</span>
+                    <h4>Polémicas y Política</h4>
+                    <p>Mundiales marcados por regímenes autoritarios.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 5 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="maradona.png" alt="La Mano de Dios">
+                  <div class="info-overlay">
+                    <span class="anio">1986</span>
+                    <h4>La Mano de Dios</h4>
+                    <p>El histórico gol de Maradona frente a Inglaterra.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tarjeta 6 -->
+              <div class="col-md-4">
+                <div class="tarjeta-historia">
+                  <img src="pelado.jpg" alt="El cabezazo de Zidane">
+                  <div class="info-overlay">
+                    <span class="anio">2006</span>
+                    <h4>El Cabezazo de Zidane</h4>
+                    <p>La expulsión del astro francés en la final de Berlín.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- BOTONES DE CONTROL -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCRIPT DE BOOTSTRAP (NECESARIO PARA EL CARRUSEL) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 
 
